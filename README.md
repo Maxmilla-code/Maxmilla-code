@@ -38,7 +38,7 @@ I turn messy financial and operational data into accurate, reliable reports. I h
 **Job Listings Scraper**
 Collects QA and tech job postings from job APIs and company boards and displays them in a swipe-card interface. Built with a PRD-first workflow.
 <!-- Add 1–2 lines on what you learned or the tech used -->
-# Strongest Takeaways from the QA Job Scraper
+### Strongest Takeaways from the QA Job Scraper
 
 1. **Design for trust, not just speed.** The project avoids HTML scraping, respects rate limits, and never deletes or rewrites stored jobs, so an old save can't be lost to a new scrape. Being careful with data integrity is the core engineering habit here.
 
