@@ -50,8 +50,8 @@ Collects QA and tech job postings from job APIs and company boards and displays 
 
 I'm open to data and technical support roles, remote or hybrid, and happy to talk about reconciliation, data quality, or analytics.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://linkedin.com/in/your-profile)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/maxmuthoni/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:maxmillamuthoni1@gmail.com)
 
 <br>
 
