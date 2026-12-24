@@ -1,78 +1,64 @@
 # 👋 Hi, I'm Maxmilla Njahira
 
-### Software Engineer 
+### Data Analyst | Software Engineering Graduate
 
-I'm a passionate software engineer who thrives on solving performance-driven challenges with user-focused solutions. I love building high-performance products that make a real impact.
+I turn messy financial and operational data into accurate, reliable reports. I have hands-on experience reconciling transactions, investigating discrepancies, and building Excel and QuickBooks reporting for management. I'm looking for remote data and technical support roles where data quality matters.
 
 <br>
 
 ## What I Do
 
-Build scalable, modern web applications with cutting-edge technologies
+- Reconcile high volumes of transaction and financial data, and trace discrepancies to their root cause
+- Validate and clean datasets to keep reports accurate and audit-ready
+- Build sales and financial reports in Excel and analyze performance trends for decision-making
+- Troubleshoot failed transactions and work with stakeholders to resolve issues quickly
 
-Transform complex problems into elegant, user-friendly solutions
-
-Collaborate with cross-functional teams to drive innovation and deliver results
-
-Currently exploring devops and cloud.
 <br>
 
 ## 🛠️ Tech Stack
 
-### **Languages**
+### **Data & Analysis**
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black&style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white&style=for-the-badge)
+![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logoColor=white)
+
+### **Programming**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=for-the-badge)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
-### **Frontend**
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000?logo=shadcnui&logoColor=fff&style=for-the-badge)
-
-### **Backend & Database**
-
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?logo=drizzle&logoColor=000&style=for-the-badge)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) 
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) 
-
-
-
-### **DevOps & Tools**
+### **Tools**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=for-the-badge)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?logo=vercel&logoColor=white&style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge)
 
-<br>
+## 🔍 Featured Projects
 
+**Job Listings Scraper**
+Collects QA and tech job postings from job APIs and company boards and displays them in a swipe-card interface. Built with a PRD-first workflow.
+<!-- Add 1–2 lines on what you learned or the tech used -->
+# Strongest Takeaways from the QA Job Scraper
 
+1. **Design for trust, not just speed.** The project avoids HTML scraping, respects rate limits, and never deletes or rewrites stored jobs, so an old save can't be lost to a new scrape. Being careful with data integrity is the core engineering habit here.
 
-## 🌟 Featured Projects
+2. **Make inferences transparent.** Since no API says whether a job is open to Kenyan applicants, the eligibility and entry-level labels come from ordered, explainable rules with `fit_reasons` attached. Uncertain jobs are labeled "unclear" instead of silently hidden, which is the kind of honest reporting data roles depend on.
 
-Check out my pinned repositories below to see what I've been working on!
-
-<br>
+3. **Test without the network.** Parsing is separated from fetching, and all 177 tests run offline against saved API fixtures. That makes the pipeline reproducible and easy to debug, a practice that matters in any data or engineering pipeline.
 
 ## 📫 Let's Connect
 
-I'm always open to interesting conversations and collaboration opportunities!
+I'm open to data and technical support roles, remote or hybrid, and happy to talk about reconciliation, data quality, or analytics.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://linkedin.com/in/YOUR_PROFILE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://linkedin.com/in/your-profile)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:your.email@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=white)](https://yourportfolio.com)
 
 <br>
 
-
-
-
 <div align="center">
-  
+
 ### ⚡ "Code is like humor. When you have to explain it, it's bad." – Cory House
 
-**Thanks for stopping by! Feel free to explore my repositories and don't hesitate to reach out!** 
+**Thanks for stopping by! Feel free to explore my repositories and reach out.**
 
 </div>
